@@ -1,0 +1,37 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+*.png
+*.jpeg
+*.jpg
+*.pt
+*.pth
+.env
+*.npz
+*.json
+*.txt
+*.zip
+.DS_Store
+
+# Evaluation outputs
+evaluation/predictions_*
+evaluation/two_stage/
+dataset/train
+dataset/val
+dataset/test/images
+dataset/test/labels
+
+mlflow.db
+*.cache
+*.csv
+scratch/
+data/validation_violations/
+evaluation/yolo_evaluation/
+dataset/yolo/
