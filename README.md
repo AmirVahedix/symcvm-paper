@@ -1,4 +1,4 @@
-# SymCVM - Automated CVM Assessment with a Symbolic Engine
+# SymCVM - Automated CVM Assessment
 
 This repository contains the official implementation of our two-stage deep learning pipeline for automated Cervical Vertebral Maturation (CVM) landmark localization and skeletal staging (CS1–CS6) on lateral cephalometric radiographs.
 
